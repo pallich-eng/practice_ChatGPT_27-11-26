@@ -7,7 +7,7 @@ type Photo = {
 const interests = ["Good times with friends", "PlayStation 5 gaming", "AI-assisted web development"];
 
 const photos: Photo[] = [
-  { fileName: "2011-04-26 01.53.08.jpg", date: "April 2011", description: "Personal photograph from April 2011." },
+  { fileName: "me & ROV.jpg", date: "Date to be confirmed", description: "A photograph with an ROV." },
   { fileName: "20210523_150506.jpg", date: "May 2021", description: "Personal photograph from May 2021." },
   { fileName: "20210603_163653.jpg", date: "June 2021", description: "Personal photograph from June 2021." },
   { fileName: "20220807_145008.jpg", date: "August 2022", description: "Personal photograph from August 2022." },
@@ -22,7 +22,7 @@ const photos: Photo[] = [
   { fileName: "DSC00749.JPG", date: "Date to be confirmed", description: "Personal photograph awaiting a confirmed date." },
   { fileName: "DSC01525.JPG", date: "Date to be confirmed", description: "Personal photograph awaiting a confirmed date." },
   { fileName: "IMG_0262.JPG", date: "Date to be confirmed", description: "Personal photograph awaiting a confirmed date." },
-  { fileName: "me & ROV.jpg", date: "Date to be confirmed", description: "A photograph with an ROV." },
+  { fileName: "2011-04-26 01.53.08.jpg", date: "April 2011", description: "Personal photograph from April 2011." },
   { fileName: "project Emerald Sea complete.jpg", date: "Date to be confirmed", description: "Emerald Sea project completed." },
 ];
 
@@ -32,7 +32,7 @@ function App() {
       <section className="hero" aria-labelledby="name">
         <div className="hero-content">
           <p className="eyebrow">Offshore engineering · DP-3 operations</p>
-          <h1 id="name">Oleh Palahin</h1>
+          <h1 id="name">Palagin Oleg</h1>
           <p className="role">Chief Engineer</p>
           <p className="lead">
             Keeping offshore accommodation barges ready for every operation:
@@ -99,7 +99,7 @@ function App() {
         </div>
       </section>
 
-      <footer>Oleh Palahin · offshore engineering · reliability at sea</footer>
+      <footer>Palagin Oleg · offshore engineering · reliability at sea</footer>
     </main>
   );
 }
