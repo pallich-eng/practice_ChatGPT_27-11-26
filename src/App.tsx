@@ -57,6 +57,7 @@ const copy = {
     checklistItems: ["Power generation checked", "DP-3 support systems ready", "Maintenance tasks reviewed", "Safety equipment verified"],
     complete: "completed",
     footer: "Palagin Oleg · offshore engineering · reliability at sea",
+    backToTop: "Back to top",
   },
   uk: {
     brand: "Палагін Олег",
@@ -90,6 +91,7 @@ const copy = {
     checklistItems: ["Перевірено генерацію енергії", "Системи підтримки DP-3 готові", "Завдання з техобслуговування переглянуто", "Перевірено захисне обладнання"],
     complete: "виконано",
     footer: "Палагін Олег · офшорна інженерія · надійність у морі",
+    backToTop: "Повернутися нагору",
   },
 } as const;
 
@@ -125,7 +127,7 @@ function App() {
   const completed = Object.values(checks).filter(Boolean).length;
 
   return (
-    <main>
+    <main id="top">
       <header className="topbar">
         <a className="brand" href="#name">{t.brand}</a>
         <div className="controls">
@@ -214,7 +216,12 @@ function App() {
         </div>
         {visiblePhotos.length === 0 && <p className="empty-state">{t.noPhotos}</p>}
       </section>
-      <footer>{t.footer}</footer>
+      <footer>
+        <p>{t.footer}</p>
+        <button className="back-to-top" type="button" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}>
+          <span aria-hidden="true">↑</span> {t.backToTop}
+        </button>
+      </footer>
     </main>
   );
 }
