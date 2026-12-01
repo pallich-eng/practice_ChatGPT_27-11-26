@@ -7,6 +7,7 @@ type Photo = {
 const interests = ["Good times with friends", "PlayStation 5 gaming", "AI-assisted web development"];
 
 const photos: Photo[] = [
+  { fileName: "2011-04-26 01.53.08.jpg", date: "April 2011", description: "Personal photograph from April 2011." },
   { fileName: "20210523_150506.jpg", date: "May 2021", description: "Personal photograph from May 2021." },
   { fileName: "20210603_163653.jpg", date: "June 2021", description: "Personal photograph from June 2021." },
   { fileName: "20220807_145008.jpg", date: "August 2022", description: "Personal photograph from August 2022." },
@@ -15,6 +16,14 @@ const photos: Photo[] = [
   { fileName: "IMG-20220831-WA0013(1).jpg", date: "August 2022", description: "Personal photograph from late August 2022." },
   { fileName: "IMG-20220901-WA0039.jpg", date: "September 2022", description: "Personal photograph from September 2022." },
   { fileName: "20_11783.jpg", date: "Date to be confirmed", description: "Personal photograph awaiting a confirmed date." },
+  { fileName: "AGILE3A.JPG", date: "Date to be confirmed", description: "Photograph connected with Agile 3." },
+  { fileName: "DSC00648.JPG", date: "Date to be confirmed", description: "Personal photograph awaiting a confirmed date." },
+  { fileName: "DSC00679.JPG", date: "Date to be confirmed", description: "Personal photograph awaiting a confirmed date." },
+  { fileName: "DSC00749.JPG", date: "Date to be confirmed", description: "Personal photograph awaiting a confirmed date." },
+  { fileName: "DSC01525.JPG", date: "Date to be confirmed", description: "Personal photograph awaiting a confirmed date." },
+  { fileName: "IMG_0262.JPG", date: "Date to be confirmed", description: "Personal photograph awaiting a confirmed date." },
+  { fileName: "me & ROV.jpg", date: "Date to be confirmed", description: "A photograph with an ROV." },
+  { fileName: "project Emerald Sea complete.jpg", date: "Date to be confirmed", description: "Emerald Sea project completed." },
 ];
 
 function App() {
