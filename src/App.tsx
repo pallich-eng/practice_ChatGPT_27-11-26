@@ -30,23 +30,32 @@ function App() {
   return (
     <main>
       <section className="hero" aria-labelledby="name">
-        <p className="eyebrow">Personal website</p>
-        <h1 id="name">Oleh Palahin</h1>
-        <p className="lead">
-          Chief Engineer on DP-3 accommodation barges. I work where precision,
-          responsibility and reliability matter most.
-        </p>
-        <a className="button" href="#about">Learn more</a>
+        <div className="hero-content">
+          <p className="eyebrow">Offshore engineering · DP-3 operations</p>
+          <h1 id="name">Oleh Palahin</h1>
+          <p className="role">Chief Engineer</p>
+          <p className="lead">
+            Keeping offshore accommodation barges ready for every operation:
+            power, propulsion, maintenance and reliable engineering at sea.
+          </p>
+          <div className="hero-tags" aria-label="Professional focus">
+            <span>DP-3</span>
+            <span>Marine systems</span>
+            <span>Maintenance</span>
+          </div>
+          <a className="button" href="#about">Explore my work</a>
+        </div>
       </section>
 
       <section id="about" className="content">
         <article className="profile-card">
           <span className="number">43</span>
           <div>
-            <h2>About me</h2>
+            <p className="eyebrow">Experience</p>
+            <h2>Engineering at sea</h2>
             <p>
-              I am 43 years old. I combine technical expertise in the maritime
-              industry with a strong interest in modern digital tools.
+              I combine hands-on marine engineering with a disciplined approach
+              to technical systems, maintenance and operational reliability.
             </p>
           </div>
         </article>
@@ -90,7 +99,7 @@ function App() {
         </div>
       </section>
 
-      <footer>Oleh Palahin · technology, reliability, growth</footer>
+      <footer>Oleh Palahin · offshore engineering · reliability at sea</footer>
     </main>
   );
 }

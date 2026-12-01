@@ -1,8 +1,8 @@
-@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
 
 :root {
-  color: #eef4f7;
-  background: #071b26;
+  color: #edf4f5;
+  background: #06141e;
   font-family: "Manrope", sans-serif;
   font-synthesis: none;
 }
@@ -13,58 +13,98 @@ body {
   margin: 0;
   min-width: 320px;
   background:
-    radial-gradient(circle at 84% 11%, rgba(53, 168, 160, 0.3), transparent 26rem),
-    linear-gradient(135deg, #061720, #0b2a36);
+    linear-gradient(rgba(5, 17, 27, 0.98), rgba(5, 20, 30, 0.98)),
+    repeating-linear-gradient(90deg, transparent 0 79px, rgba(123, 190, 194, 0.04) 80px);
 }
 
-main { max-width: 1100px; margin: 0 auto; padding: 28px; }
+main { max-width: 1200px; margin: 0 auto; padding: 28px; }
 
 .hero {
-  min-height: 520px;
-  padding: clamp(48px, 10vw, 110px) clamp(28px, 8vw, 94px);
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  border: 1px solid rgba(198, 236, 233, 0.18);
-  border-radius: 28px;
-  background: rgba(5, 28, 38, 0.62);
-  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.22);
+  position: relative;
+  isolation: isolate;
+  min-height: 620px;
+  overflow: hidden;
+  border: 1px solid rgba(151, 223, 223, 0.25);
+  border-radius: 8px;
+  background:
+    linear-gradient(90deg, rgba(3, 15, 24, 0.96) 0%, rgba(3, 15, 24, 0.78) 48%, rgba(3, 15, 24, 0.26) 100%),
+    url("/photos/project Emerald Sea complete.jpg") center / cover;
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.35);
+}
+
+.hero::after {
+  position: absolute;
+  z-index: -1;
+  right: 40px;
+  bottom: 36px;
+  width: 120px;
+  height: 120px;
+  border: 1px solid rgba(152, 234, 224, 0.5);
+  border-radius: 50%;
+  content: "";
+  box-shadow: 0 0 0 20px rgba(152, 234, 224, 0.08), 0 0 0 40px rgba(152, 234, 224, 0.04);
+}
+
+.hero-content {
+  max-width: 740px;
+  padding: clamp(48px, 9vw, 108px) clamp(28px, 8vw, 94px);
 }
 
 .eyebrow {
   margin: 0 0 14px;
-  color: #79d6c9;
-  font-size: 0.75rem;
+  color: #9ce8de;
+  font-size: 0.72rem;
   font-weight: 800;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
 }
 
+h1, h2, .role { font-family: "Barlow Condensed", Impact, sans-serif; text-transform: uppercase; }
 h1, h2 { margin: 0; }
 
 h1 {
   max-width: 750px;
-  font-family: "Playfair Display", Georgia, serif;
-  font-size: clamp(3.4rem, 9vw, 7rem);
-  line-height: 0.98;
+  font-size: clamp(4rem, 11vw, 8rem);
+  line-height: 0.82;
+  letter-spacing: 0.02em;
 }
 
-h2 { font-size: 1.5rem; }
+.role {
+  margin: 18px 0 0;
+  color: #f4b74f;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+}
+
+h2 { font-size: 2rem; letter-spacing: 0.03em; }
 
 .lead {
-  max-width: 650px;
-  margin: 26px 0 34px;
-  color: #c6d7dc;
-  font-size: clamp(1.05rem, 2vw, 1.3rem);
-  line-height: 1.7;
+  max-width: 620px;
+  margin: 28px 0;
+  color: #cfdbde;
+  font-size: clamp(1rem, 2vw, 1.22rem);
+  line-height: 1.75;
+}
+
+.hero-tags { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 34px; }
+
+.hero-tags span {
+  padding: 8px 11px;
+  border: 1px solid rgba(156, 232, 222, 0.38);
+  color: #bde8e2;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
 .button {
-  width: fit-content;
+  display: inline-block;
   padding: 14px 20px;
-  border-radius: 999px;
-  color: #06202a;
-  background: #a7e7df;
+  border: 1px solid #f4b74f;
+  color: #101c23;
+  background: #f4b74f;
   font-weight: 800;
   text-decoration: none;
 }
@@ -72,46 +112,45 @@ h2 { font-size: 1.5rem; }
 .content {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
-  padding: 70px 0;
+  gap: 16px;
+  padding: 58px 0;
 }
 
 article {
   padding: 28px;
-  border: 1px solid rgba(198, 236, 233, 0.15);
-  border-radius: 20px;
-  background: rgba(255, 255, 255, 0.055);
+  border-top: 3px solid #477c82;
+  background: #0b222d;
 }
 
-article p, li, figcaption p { color: #c6d7dc; line-height: 1.65; }
+article p, li, figcaption p { color: #c5d4d8; line-height: 1.65; }
 
-.profile-card { display: flex; gap: 22px; align-items: center; }
+.profile-card { display: flex; gap: 20px; align-items: center; border-color: #f4b74f; }
 
 .number {
-  color: #a7e7df;
-  font-size: 3.3rem;
-  font-weight: 800;
+  color: #f4b74f;
+  font-family: "Barlow Condensed", Impact, sans-serif;
+  font-size: 4rem;
+  font-weight: 700;
   line-height: 1;
 }
 
 ul { padding-left: 20px; margin-bottom: 0; }
 
-.gallery { padding: 8px 0 70px; }
+.gallery { padding: 12px 0 70px; }
 
 .gallery-heading { margin-bottom: 24px; }
 
 .photo-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  gap: 16px;
 }
 
 .photo-card {
   overflow: hidden;
   margin: 0;
-  border: 1px solid rgba(198, 236, 233, 0.15);
-  border-radius: 20px;
-  background: rgba(255, 255, 255, 0.055);
+  border: 1px solid rgba(151, 223, 223, 0.18);
+  background: #0b222d;
 }
 
 .photo-card img {
@@ -119,28 +158,30 @@ ul { padding-left: 20px; margin-bottom: 0; }
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
-  background: #0b2a36;
+  background: #102c38;
+  filter: saturate(0.88) contrast(1.05);
 }
 
-figcaption { padding: 20px; }
+figcaption { padding: 18px 20px 20px; }
 
 figcaption span, time {
   display: block;
-  color: #a7e7df;
-  font-size: 0.78rem;
+  color: #9ce8de;
+  font-size: 0.75rem;
   font-weight: 800;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
 }
 
-time { margin-top: 6px; color: #91aeb6; }
+time { margin-top: 5px; color: #e1a846; }
 figcaption p { margin: 14px 0 0; }
-footer { padding: 0 0 30px; color: #91aeb6; text-align: center; font-size: 0.9rem; }
+footer { padding: 0 0 30px; color: #86a5ad; text-align: center; font-size: 0.82rem; letter-spacing: 0.06em; text-transform: uppercase; }
 
 @media (max-width: 760px) {
   main { padding: 16px; }
+  .hero { min-height: 580px; }
+  .hero-content { padding: 70px 28px; }
   .content, .photo-grid { grid-template-columns: 1fr; }
-  .content { padding: 34px 0; }
-  .gallery { padding-bottom: 34px; }
-  .hero { min-height: 470px; }
+  .content { padding: 32px 0; }
+  .gallery { padding-bottom: 32px; }
 }
