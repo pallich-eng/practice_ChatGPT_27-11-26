@@ -1,4 +1,21 @@
+type Photo = {
+  fileName: string;
+  date: string;
+  description: string;
+};
+
 const interests = ["Good times with friends", "PlayStation 5 gaming", "AI-assisted web development"];
+
+const photos: Photo[] = [
+  { fileName: "20210523_150506.jpg", date: "May 2021", description: "Personal photograph from May 2021." },
+  { fileName: "20210603_163653.jpg", date: "June 2021", description: "Personal photograph from June 2021." },
+  { fileName: "20220807_145008.jpg", date: "August 2022", description: "Personal photograph from August 2022." },
+  { fileName: "IMG-20220825-WA0014.jpg", date: "August 2022", description: "Personal photograph from August 2022." },
+  { fileName: "20220831_170711.jpg", date: "August 2022", description: "Personal photograph taken in the afternoon." },
+  { fileName: "IMG-20220831-WA0013(1).jpg", date: "August 2022", description: "Personal photograph from late August 2022." },
+  { fileName: "IMG-20220901-WA0039.jpg", date: "September 2022", description: "Personal photograph from September 2022." },
+  { fileName: "20_11783.jpg", date: "Date to be confirmed", description: "Personal photograph awaiting a confirmed date." },
+];
 
 function App() {
   return (
@@ -43,6 +60,25 @@ function App() {
             ))}
           </ul>
         </article>
+      </section>
+
+      <section className="gallery" aria-labelledby="gallery-title">
+        <div className="gallery-heading">
+          <p className="eyebrow">Chronology</p>
+          <h2 id="gallery-title">Photo gallery</h2>
+        </div>
+        <div className="photo-grid">
+          {photos.map((photo, index) => (
+            <figure className="photo-card" key={photo.fileName}>
+              <img src={`/photos/${photo.fileName}`} alt={`Photo ${index + 1}: ${photo.description}`} />
+              <figcaption>
+                <span>Photo {index + 1}</span>
+                <time>{photo.date}</time>
+                <p>{photo.description}</p>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
       </section>
 
       <footer>Oleh Palahin · technology, reliability, growth</footer>

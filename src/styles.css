@@ -83,7 +83,7 @@ article {
   background: rgba(255, 255, 255, 0.055);
 }
 
-article p, li { color: #c6d7dc; line-height: 1.65; }
+article p, li, figcaption p { color: #c6d7dc; line-height: 1.65; }
 
 .profile-card { display: flex; gap: 22px; align-items: center; }
 
@@ -95,10 +95,52 @@ article p, li { color: #c6d7dc; line-height: 1.65; }
 }
 
 ul { padding-left: 20px; margin-bottom: 0; }
+
+.gallery { padding: 8px 0 70px; }
+
+.gallery-heading { margin-bottom: 24px; }
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.photo-card {
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid rgba(198, 236, 233, 0.15);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.055);
+}
+
+.photo-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: #0b2a36;
+}
+
+figcaption { padding: 20px; }
+
+figcaption span, time {
+  display: block;
+  color: #a7e7df;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+time { margin-top: 6px; color: #91aeb6; }
+figcaption p { margin: 14px 0 0; }
 footer { padding: 0 0 30px; color: #91aeb6; text-align: center; font-size: 0.9rem; }
 
 @media (max-width: 760px) {
   main { padding: 16px; }
-  .content { grid-template-columns: 1fr; padding: 34px 0; }
+  .content, .photo-grid { grid-template-columns: 1fr; }
+  .content { padding: 34px 0; }
+  .gallery { padding-bottom: 34px; }
   .hero { min-height: 470px; }
 }
